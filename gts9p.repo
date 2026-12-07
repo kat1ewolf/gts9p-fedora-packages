@@ -1,0 +1,12 @@
+[gts9p]
+name=Galaxy Tab S9+ (SM-X810) port - Fedora $releasever
+baseurl=https://kat1ewolf.github.io/gts9p-fedora-packages/fedora/$releasever/$basearch/
+enabled=1
+gpgcheck=1
+repo_gpgcheck=1
+gpgkey=https://kat1ewolf.github.io/gts9p-fedora-packages/RPM-GPG-KEY-gts9p
+metadata_expire=6h
+# The port's builds of packages Fedora also ships (libcamera, fprintd, ...)
+# must win over Fedora's.
+priority=10
+skip_if_unavailable=True
